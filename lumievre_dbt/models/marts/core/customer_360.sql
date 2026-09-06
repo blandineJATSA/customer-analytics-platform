@@ -35,6 +35,7 @@ select
     crm_dedup.email,
     crm_dedup.country,
     crm_dedup.signup_date,
+    acq.acquisition_channel,
     order_agg.first_order_date,
     order_agg.last_order_date,
     order_agg.total_orders,
@@ -61,3 +62,4 @@ left join {{ ref('stg_loyalty__program') }} loy on crm_dedup.customer_id = loy.c
 left join support_agg sup on crm_dedup.customer_id = sup.customer_id
 left join {{ ref('int_churn_labels') }} churn on crm_dedup.customer_id = churn.customer_id
 left join {{ ref('int_customer_rfm') }} rfm on crm_dedup.customer_id = rfm.customer_id
+left join {{ ref('stg_crm__acquisition_channel') }} acq on crm_dedup.customer_id = acq.customer_id

@@ -3,6 +3,7 @@
 select
     customer_id,
     country,
+    acquisition_channel,
     signup_date,
     first_order_date,
     last_order_date,

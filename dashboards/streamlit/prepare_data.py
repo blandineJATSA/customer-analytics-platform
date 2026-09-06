@@ -12,7 +12,7 @@ OUT_DIR = Path(__file__).resolve().parent
 
 # 1. Les clients fidèles retail, avec leur segment RFM
 rfm = pandas_gbq.read_gbq(f"""
-    SELECT customer_id, recency, frequency, monetary, rfm_segment AS segment, churned
+    SELECT customer_id, recency, frequency, monetary, rfm_segment AS segment, churned,acquisition_channel
     FROM `{PROJECT_ID}.lumievre_marts.customer_risk_segments`
     WHERE rfm_segment != 'non_fidele_ou_b2b'
 """, project_id=PROJECT_ID)

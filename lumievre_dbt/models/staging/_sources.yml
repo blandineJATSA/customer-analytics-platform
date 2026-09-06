@@ -14,3 +14,4 @@ sources:
       - name: payments
       - name: campaigns
       - name: campaign_sends
+      - name: customer_acquisition

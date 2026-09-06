@@ -1,0 +1,9 @@
+feature,coefficient,motif,direction,poids
+recency,0.7903781525328027,Temps écoulé depuis le dernier achat,augmente,0.7903781525328027
+frequency,-0.4894321714668379,Fréquence d'achat,diminue,0.4894321714668379
+low_satisfaction,0.412369263277775,Insatisfaction signalée au support,augmente,0.412369263277775
+monetary,-0.405362714974958,Montant total dépensé,diminue,0.405362714974958
+nb_sends,-0.1045531828967892,Nombre de campagnes déjà reçues,diminue,0.1045531828967892
+loyalty_tier_aucun,0.07711986978873196,N'est pas inscrit au programme fidélité,augmente,0.07711986978873196
+nb_tickets,-0.07121649282648765,Nombre de tickets support ouverts,diminue,0.07121649282648765
+ever_opened,0.057448333703809126,A déjà ouvert un email de campagne,augmente,0.057448333703809126
