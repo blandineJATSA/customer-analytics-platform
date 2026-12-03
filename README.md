@@ -9,7 +9,6 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Modeling-F7931E?logo=scikitlearn&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-Tracking-0194E2?logo=mlflow&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-Dashboard-4285F4?logo=looker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 Un client fidèle sur trois finit par partir sans prévenir. Le pire : personne ne
@@ -133,7 +132,7 @@ Le projet suit 13 phases, du cadrage métier jusqu'à l'industrialisation.
 | 6 | Entrepôt de données (GCS + BigQuery) | Terminé |
 | 7 | Ingestion | Terminé |
 | 8 | Transformation SQL (dbt) | Terminé |
-| 9 | Dashboards (Looker Studio) | Terminé |
+| 9 | Dashboards (Streamlit) | Terminé |
 | 10 | Machine Learning (comparaison objective de 3 approches) | Terminé |
 | 11 | Orchestration (Airflow via Docker) | Terminé |
 | 12 | Monitoring & Qualité (tests automatisés, alerting) | Terminé |
@@ -146,7 +145,7 @@ techniques) est documentée dans un journal de 14 décisions d'architecture
 ## Stack technique
 GCS (data lake) → BigQuery (warehouse) → dbt (transformation SQL) → Python
 (ingestion, génération de données, ML) → Airflow/Docker (orchestration) →
-MLflow (suivi des modèles) → Looker Studio et Streamlit (dashboards) → GitHub Actions (CI/CD).
+MLflow (suivi des modèles) → Streamlit (dashboard) → GitHub Actions (CI/CD).
 
 ## Structure du repo
 
