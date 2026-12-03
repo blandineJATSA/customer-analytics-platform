@@ -1,5 +1,16 @@
 # Lumièvre — Customer Analytics Platform
 
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Google Cloud Storage](https://img.shields.io/badge/GCS-Data%20Lake-4285F4?logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-Data%20Warehouse-4285F4?logo=googlecloud&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-Transformation-FF694B?logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-Orchestration-017CEE?logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-Modeling-F7931E?logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-Tracking-0194E2?logo=mlflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
 Un client fidèle sur trois finit par partir sans prévenir. Le pire : personne ne
 le voit venir avant qu'il ne soit trop tard.
 
@@ -121,7 +132,7 @@ Le projet suit 13 phases, du cadrage métier jusqu'à l'industrialisation.
 | 6 | Entrepôt de données (GCS + BigQuery) | Terminé |
 | 7 | Ingestion | Terminé |
 | 8 | Transformation SQL (dbt) | Terminé |
-| 9 | Dashboards (Looker Studio) | Terminé |
+| 9 | Dashboards (Streamlit) | Terminé |
 | 10 | Machine Learning (comparaison objective de 3 approches) | Terminé |
 | 11 | Orchestration (Airflow via Docker) | Terminé |
 | 12 | Monitoring & Qualité (tests automatisés, alerting) | Terminé |
@@ -134,7 +145,7 @@ techniques) est documentée dans un journal de 14 décisions d'architecture
 ## Stack technique
 GCS (data lake) → BigQuery (warehouse) → dbt (transformation SQL) → Python
 (ingestion, génération de données, ML) → Airflow/Docker (orchestration) →
-MLflow (suivi des modèles) → Looker Studio et Streamlit (dashboards) → GitHub Actions (CI/CD).
+MLflow (suivi des modèles) → Streamlit (dashboard) → GitHub Actions (CI/CD).
 
 ## Structure du repo
 
